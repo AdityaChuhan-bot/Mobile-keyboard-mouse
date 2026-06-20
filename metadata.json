@@ -1,0 +1,6 @@
+{
+  "name": "Keyboard & Mouse Pro",
+  "description": "Android client for Hybrid Keyboard & Mouse Pro, controlling your PC over USB, Bluetooth, and Wi-Fi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
